@@ -1,29 +1,47 @@
-# Hi there, I'm Surapong Khambusdee (Frong) 👋
+![Killer Queen Banner](./kq-banner.jpg)
 
-🎓 **Information Technology (IT) Student**  
-💻 Interested in **IT** & **Web Development**  
-📫 Reach me at: **670401233110@udru.ac.th**
+<div align="center">
 
----
+# 💀 『KILLER QUEEN』has already touched this profile.
 
-### 🛠️ Tools & Technologies
+### **Surapong Khambusdee (Frong)** — *Information Technology Student*
 
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+[![Email](https://img.shields.io/badge/Email-670401233110%40udru.ac.th-EC407A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:670401233110@udru.ac.th)
+![Focus](https://img.shields.io/badge/Focus-IT%20%26%20Web%20Development-7B1FA2?style=for-the-badge)
+![Stand](https://img.shields.io/badge/Theme-JoJo%20Part%204%20%E2%80%A2%20Killer%20Queen-D4AF37?style=for-the-badge&logoColor=black)
+
+</div>
 
 ---
 
-### 📌 About Me
-
-- 🌱 Currently studying **Information Technology**
-- 💡 Focusing on **Web Development** and core IT fundamentals
-- 🎯 Always learning new tools and building projects step by step
+> *"My name is **Surapong Khambusdee (Frong)**. I am an Information Technology student interested in IT & Web Development. I prefer a quiet coding life — writing clean code, building web apps, and shipping projects with zero bugs left behind."*
 
 ---
 
-### 📊 GitHub Stats
+### 💣 Stand Abilities — Tools & Technologies
 
-![josojosap's GitHub stats](https://github-readme-stats.vercel.app/api?username=josojosap&show_icons=true&theme=tokyonight)
+| Bomb | Ability | Tech Stack |
+| :--- | :--- | :--- |
+| 💥 **First Bomb** | Styling & Interactive Web UI | ![CSS3](https://img.shields.io/badge/CSS3-EC407A?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-D4AF37?style=flat-square&logo=javascript&logoColor=black) |
+| 🔥 **Second Bomb: Sheer Heart Attack** | Automation & Relational Data | ![Python](https://img.shields.io/badge/Python-7B1FA2?style=flat-square&logo=python&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4A148C?style=flat-square&logo=mysql&logoColor=white) |
+| ⏳ **Third Bomb: Bites the Dust** | Version Control & Recovery | ![Git](https://img.shields.io/badge/Git-1A0E24?style=flat-square&logo=git&logoColor=EC407A) |
+
+---
+
+### 🗂️ Featured Works (5 Projects)
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| 💀 [killer-queen-portfolio](https://github.com/josojosap/killer-queen-portfolio) | JoJo Part 4 Killer Queen themed personal portfolio webpage | `HTML` `CSS` |
+| ⚡ [morioh-task-tracker](https://github.com/josojosap/morioh-task-tracker) | Interactive study & task tracker web app with `localStorage` | `JavaScript` `CSS` |
+| 🗄️ [student-grade-mysql](https://github.com/josojosap/student-grade-mysql) | Relational database schema & GPA queries for IT student records | `MySQL` `SQL` |
+| 🐍 [python-file-organizer](https://github.com/josojosap/python-file-organizer) | Python CLI tool to sort folders cleanly with `--dry-run` mode | `Python` |
+| 🔁 [git-workflow-cheatsheet](https://github.com/josojosap/git-workflow-cheatsheet) | Essential Git commands & branching workflow guide for IT students | `Git` `HTML` |
+
+---
+
+<div align="center">
+
+*「無駄のない静かなコードを。」— Quiet, clean, and explosive web development.*
+
+</div>
