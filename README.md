@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi there, I'm Surapong Khambusdee (Frong) 👋
 
-<!--
-**josojosap/josojosap** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Information Technology (IT) Student**  
+💻 Interested in **IT** & **Web Development**  
+📫 Reach me at: **670401233110@udru.ac.th**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tools & Technologies
+
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+### 📌 About Me
+
+- 🌱 Currently studying **Information Technology**
+- 💡 Focusing on **Web Development** and core IT fundamentals
+- 🎯 Always learning new tools and building projects step by step
+
+---
+
+### 📊 GitHub Stats
+
+![josojosap's GitHub stats](https://github-readme-stats.vercel.app/api?username=josojosap&show_icons=true&theme=tokyonight)
